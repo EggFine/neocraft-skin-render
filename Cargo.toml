@@ -1,0 +1,26 @@
+[package]
+name = "neocraft-skin-render"
+version = "0.1.0"
+edition = "2024"
+description = "Render Minecraft: Java Edition player skins and capes on the CPU: head avatars, thumbnails, flat sheets and 3D views, in pure Rust"
+license = "MPL-2.0"
+authors = ["EggFine"]
+repository = "https://github.com/EggFine/neocraft-skin-render"
+readme = "README.md"
+keywords = ["minecraft", "skin", "renderer", "rasterizer", "avatar"]
+categories = ["rendering", "graphics", "game-development", "multimedia::images"]
+include = ["src/**/*.rs", "examples/**/*.rs", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[dependencies]
+base64 = "0.22"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "warn"
+unexpected_cfgs = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
+unimplemented = "warn"
